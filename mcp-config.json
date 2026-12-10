@@ -1,0 +1,11 @@
+{
+  "transport": "stdio",
+  "command": "node",
+  "args": [
+    "lib/bin.js"
+  ],
+  "env": {},
+  "url": null,
+  "source": "package.json bin.dsh-connect-workbuddy",
+  "confidence": "low"
+}

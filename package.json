@@ -1,0 +1,73 @@
+{
+  "name": "@yuhe520521/connect-workbuddy",
+  "displayName": "AGH Connect WorkBuddy",
+  "version": "1.0.0",
+  "description": "Expose the WorkBuddy account already signed in on this machine (CN and international) as read-only workbench tools: model catalog with credit multipliers, per-model load, credits and daily check-in status.",
+  "type": "module",
+  "main": "index.mjs",
+  "exports": "./index.mjs",
+  "author": "dingminhua",
+  "copyright": "Copyright (c) 2026 LaoDing",
+  "license": "MIT",
+  "keywords": [
+    "agh-plugin",
+    "workbuddy",
+    "codebuddy",
+    "model-catalog",
+    "credits"
+  ],
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0",
+    "agh": ">=0.1.0 <0.2.0"
+  },
+  "files": [
+    "index.mjs",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE",
+    "package.json"
+  ],
+  "agnes": {
+    "plugins": [
+      {
+        "id": "ext:agh-connect-workbuddy/main",
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "tools"
+        ],
+        "metadata": {
+          "displayName": "Connect Workbuddy",
+          "summary": "Connect Workbuddy for the AGH Harness workbench.",
+          "description": "Install with agh package add agh-connect-workbuddy.",
+          "locales": {
+            "zh-CN": {
+              "displayName": "Connect Workbuddy 插件",
+              "summary": "Connect Workbuddy 插件，用于 AGH Harness 工作台。",
+              "description": "使用 agh package add agh-connect-workbuddy 安装。"
+            }
+          }
+        }
+      }
+    ],
+    "metadata": {
+      "displayName": "AGH Connect WorkBuddy",
+      "summary": "Read-only WorkBuddy model, load, credit and check-in information on the workbench.",
+      "description": "Brings the WorkBuddy account already signed in on this machine (CN and international) into the AGH Harness workbench as four read-only tools: the upstream model catalog with each model's credit multiplier, the current per-model load, the account's credit fields, and today's daily check-in status.",
+      "locales": {
+        "zh-CN": {
+          "displayName": "AGH 连接 WorkBuddy",
+          "summary": "在工作台上只读查看 WorkBuddy 的模型、繁忙度、积分与签到状态。",
+          "description": "把本机已经登录的 WorkBuddy 账号（国内版与国际版）接进 AGH Harness 工作台，提供四个只读工具：上游模型目录与每个模型的积分倍率、当前模型繁忙度、账号积分字段、以及今天的签到状态。"
+        }
+      }
+    },
+    "provides": [
+      "tool"
+    ]
+  },
+  "agnesDocs": {
+    "en": "README.md",
+    "zh-CN": "README.zh-CN.md"
+  }
+}
